@@ -20,7 +20,7 @@ Some upcoming feature highlights:
 
 Features considered experimental for this release include:
 
-- implementation of the High Dimensional Model Reduction method (thanks to @sahin-abdullah)
+- implementation of the High Dimensional Model Reduction method (thanks to [@sahin-abdullah](https://github.com/sahin-abdullah))
 - The Lake Problem (given in [Hadka et al., 2015](https://dx.doi.org/10.1016/j.envsoft.2015.07.014); [Kwakkel et al., 2017](https://dx.doi.org/10.1016/j.envsoft.2017.06.054))
 - A new approach to using SALib, based on method chaining
 - Out-of-the-box parallel model evaluation
