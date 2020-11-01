@@ -1,7 +1,7 @@
 Latest Announcements from the SALib team
 
 
-# Announcement: SALib v1.4 development pre-release
+# SALib v1.4 development pre-release
 
 On behalf of the SALib development team I'm pleased to announce that a new
 development release is available via PyPI. Try it out with:
