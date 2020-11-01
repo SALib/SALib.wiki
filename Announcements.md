@@ -26,3 +26,7 @@ Features considered experimental for this release include:
 - The Lake Problem (given in [Hadka et al., 2015](https://dx.doi.org/10.1016/j.envsoft.2015.07.014); [Kwakkel et al., 2017](https://dx.doi.org/10.1016/j.envsoft.2017.06.054))
 - A new approach to using SALib, based on method chaining
 - Out-of-the-box parallel model evaluation
+
+Report any issues that may occur over [here](https://github.com/SALib/SALib/issues/new).
+
+Any and all feedback is appreciated.
