@@ -10,8 +10,6 @@ development release is available via PyPI. Try it out with:
 pip install --pre salib==1.4.0.dev2
 ```
 
-Report any issues that may occur over [here](https://github.com/SALib/SALib/issues/new).
-
 Some upcoming feature highlights:
 
 - Improved documentation and an FAQ
